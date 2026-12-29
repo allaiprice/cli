@@ -1,0 +1,43 @@
+{
+  "name": "allaiprice",
+  "version": "2.1.0",
+  "description": "Zero-dependency CLI & 100%-local zero-trust AI API relay verifier + global AI subscription, coding plan, startup credit & spot price radar (https://allaiprice.com).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://allaiprice.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/allaiprice/cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/allaiprice/cli/issues"
+  },
+  "bin": {
+    "allaiprice": "./bin/allaiprice.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check bin/allaiprice.mjs && node bin/allaiprice.mjs --help >/dev/null"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-pricing",
+    "llm-pricing",
+    "claude-code",
+    "codex",
+    "relay-verifier",
+    "anthropic-signature",
+    "prompt-cache",
+    "coding-plans",
+    "startup-credits",
+    "allaiprice"
+  ]
+}
